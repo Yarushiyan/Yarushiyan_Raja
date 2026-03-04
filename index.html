@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yarushiyan Rajah | Software Developer Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Yarushiyan Rajah, a Junior Software Developer based in Wolfville, NS. Specializing in Java, Python, and Web Development.">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <nav>
+        <div class="logo">YR</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+            <button class="theme-toggle" id="theme-toggle">
+                <i data-lucide="moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="profile-container">
+                <img src="profile.jpg" alt="Yarushiyan Rajah" class="profile-img">
+            </div>
+            <h1>Yarushiyan Rajah</h1>
+            <h2>Building Robust Digital Solutions</h2>
+            <p class="subtitle">Junior Software Developer | Bachelor of Computer Science Graduate (2025) @ Acadia
+                University</p>
+            <div style="display: flex; gap: 1rem;">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="card">
+                <p>I am a Junior Software Developer with a strong foundation in object-oriented programming and software
+                    engineering principles. I am a proven problem-solver with hands-on project experience in web
+                    development, database management, and data analysis. Based in Wolfville, NS, I am ready to
+                    contribute to innovative software solutions.</p>
+                <div style="margin-top: 2rem; display: flex; gap: 2rem;">
+                    <div>
+                        <p style="color: var(--primary); font-weight: 600;">Location</p>
+                        <p>Wolfville, NS</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--primary); font-weight: 600;">Education</p>
+                        <p>B.C.S @ Acadia University</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Arsenal</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Languages</h3>
+                    <div class="skills-list">
+                        <span class="skill-item">Java</span>
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">C#</span>
+                        <span class="skill-item">C++</span>
+                        <span class="skill-item">JavaScript</span>
+                        <span class="skill-item">SQL</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Development</h3>
+                    <div class="skills-list">
+                        <span class="skill-item">OOP</span>
+                        <span class="skill-item">SDLC</span>
+                        <span class="skill-item">Agile/Scrum</span>
+                        <span class="skill-item">Unit Testing</span>
+                        <span class="skill-item">UML</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Tools & Databases</h3>
+                    <div class="skills-list">
+                        <span class="skill-item">Git/GitHub</span>
+                        <span class="skill-item">Linux</span>
+                        <span class="skill-item">MySQL</span>
+                        <span class="skill-item">MongoDB</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Electronics Price Estimator</h3>
+                    <p class="subtitle">Python Web Tool</p>
+                    <p>A web-based tool developed using Python to estimate resale prices of electronics using structured
+                        datasets. Focused on clean code and reliable modeling.</p>
+                    <div style="margin-top: 1rem;">
+                        <span class="tag">Python</span>
+                        <span class="tag">Data Analysis</span>
+                        <span class="tag">Web</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Hospital Management System</h3>
+                    <p class="subtitle">MySQL Database</p>
+                    <p>Designed and implemented a relational database with SQL queries for data retrieval, reporting,
+                        and integrity management.</p>
+                    <div style="margin-top: 1rem;">
+                        <span class="tag">MySQL</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">UI</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Movie Recommendation Interface</h3>
+                    <p class="subtitle">Vanilla JS Web Interface</p>
+                    <p>Interactive client-side application that suggests movies based on user preferences using HTML,
+                        CSS, and modern JavaScript.</p>
+                    <div style="margin-top: 1rem;">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Professional Journey</h2>
+            <div class="card">
+                <div
+                    style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem;">
+                    <div>
+                        <h3>Sales & Hospitality Associate</h3>
+                        <p style="color: var(--primary); font-weight: 600;">Benjamin Bridge Winery</p>
+                    </div>
+                    <span class="tag">May 2024 - Present</span>
+                </div>
+                <ul>
+                    <li>Troubleshot POS and digital transaction system issues in a live production environment.</li>
+                    <li>Resolved peripheral device problems and data entry errors ensuring operational reliability.</li>
+                    <li>Maintained accuracy while following strict operational procedures.</li>
+                </ul>
+            </div>
+
+            <div class="card" style="margin-top: 1rem;">
+                <div
+                    style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                    <div>
+                        <h3>Front-End Associate (Cashier)</h3>
+                        <p style="color: var(--primary); font-weight: 600;">Walmart</p>
+                    </div>
+                    <span class="tag">Feb 2023 - Aug 2024</span>
+                </div>
+                <ul>
+                    <li>Operated enterprise POS systems and internal digital tools in high-volume environments.</li>
+                    <li>Ensured system accuracy and compliance with standardized procedures.</li>
+                    <li>Strengthened verbal communication and efficient problem-solving.</li>
+                </ul>
+            </div>
+
+            <div class="card" style="margin-top: 1rem;">
+                <div
+                    style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;">
+                    <div>
+                        <h3>Operations Manager</h3>
+                        <p style="color: var(--primary); font-weight: 600;">Rajah Textiles & Jewelers</p>
+                    </div>
+                    <span class="tag">2017 - 2022</span>
+                </div>
+                <ul>
+                    <li>Maintained computer systems, POS devices, and CCTV infrastructure.</li>
+                    <li>Assisted staff with technical issues and system usage.</li>
+                    <li>Coordinated operational workflows and basic IT system health checks.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Start a Conversation</h2>
+            <div class="card" style="max-width: 600px; margin: 0 auto; text-align: center;">
+                <p style="margin-bottom: 2rem;">I'm currently looking for new opportunities in software development.
+                    Let's connect!</p>
+                <div style="display: grid; gap: 1rem;">
+                    <a href="mailto:yarushiyan1@gmail.com" class="btn btn-primary"
+                        style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                        <i data-lucide="mail"></i> Email Me: yarushiyan1@gmail.com
+                    </a>
+                    <a href="tel:9026805677" class="btn btn-outline"
+                        style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                        <i data-lucide="phone"></i> Call Me: +1 902-680-5677
+                    </a>
+                    <a href="https://github.com/yarushiyan" target="_blank" class="btn btn-outline"
+                        style="display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                        <i data-lucide="github"></i> GitHub Profile
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="back-to-top" id="back-to-top">
+            <i data-lucide="chevron-up"></i>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Yarushiyan Rajah. Built with precision and passion.</p>
+    </footer>
+
+    <script>
+        // Theme Toggle Logic
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeIcon = themeToggle.querySelector('i');
+        let isDark = true;
+
+        themeToggle.addEventListener('click', () => {
+            isDark = !isDark;
+            if (isDark) {
+                document.documentElement.style.setProperty('--bg-dark', '#020617');
+                document.documentElement.style.setProperty('--bg-card', '#0f172a');
+                document.documentElement.style.setProperty('--text-main', '#f8fafc');
+                themeIcon.setAttribute('data-lucide', 'moon');
+            } else {
+                document.documentElement.style.setProperty('--bg-dark', '#f8fafc');
+                document.documentElement.style.setProperty('--bg-card', '#ffffff');
+                document.documentElement.style.setProperty('--text-main', '#020617');
+                themeIcon.setAttribute('data-lucide', 'sun');
+            }
+            lucide.createIcons();
+        });
+
+        // Back to Top Logic
+        const backToTop = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Enhanced staggered reveal animation (existing logic)
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const children = entry.target.querySelectorAll('.card, .skill-category, .hero > *');
+                    children.forEach((child, index) => {
+                        setTimeout(() => {
+                            child.style.opacity = '1';
+                            child.style.transform = 'translateY(0)';
+                        }, index * 100);
+                    });
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            const children = section.querySelectorAll('.card, .skill-category, .hero > *');
+            children.forEach(child => {
+                child.style.opacity = '0';
+                child.style.transform = 'translateY(30px)';
+                child.style.transition = 'all 0.8s cubic-bezier(0.2, 0.8, 0.2, 1)';
+            });
+            observer.observe(section);
+        });
+
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
